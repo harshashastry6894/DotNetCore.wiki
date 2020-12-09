@@ -36,4 +36,18 @@ Install ef tool:
 
 `dotnet tool install --global dotnet-ef`
 
+Add configuration in appsettings.json
+
+**To use db first approach**
+
+`dotnet ef dbcontext scaffold "Server=SHASTRY;Database=harshaDB;Trusted_Connection=True;" Microsoft.EntityFrameworkCore.SqlServer -o Models --force`
+
+**To store connection string**
+
+`dotnet user-secrets init`
+
+`dotnet user-secrets set ConnectionStrings.HarshaDbConnection "Server=SHASTRY;Database=harshaDB;Trusted_Connection=True;"`
+
+`dotnet ef dbcontext scaffold Name=ConnectionStrings.HarshaDbConnection  Microsoft.EntityFrameworkCore.SqlServer -o Models --force`
+
 
