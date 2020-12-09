@@ -38,11 +38,11 @@ Install ef tool:
 
 Add configuration in appsettings.json
 
-**To use db first approach**
+To use db first approach
 
 `dotnet ef dbcontext scaffold "Server=SHASTRY;Database=harshaDB;Trusted_Connection=True;" Microsoft.EntityFrameworkCore.SqlServer -o Models --force`
 
-**To store connection string**
+To store connection string
 
 `dotnet user-secrets init`
 
@@ -51,4 +51,9 @@ Add configuration in appsettings.json
 `dotnet ef dbcontext scaffold Name=ConnectionStrings.HarshaDbConnection  Microsoft.EntityFrameworkCore.SqlServer -o Models --force`
 
  ConfigureServices method -> `services.AddDbContext<harshaDBContext>(opt => opt.UseSqlServer      (Configuration.GetConnectionString("HarshaDbConnection")));`
+
+**Creating Dto's and map Dto to model**
+
+`dotnet add package AutoMapper.Extensions.Microsoft.DependencyInjection`
+
 
