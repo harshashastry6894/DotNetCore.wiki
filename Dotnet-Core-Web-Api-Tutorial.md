@@ -50,10 +50,12 @@ To store connection string
 
 `dotnet ef dbcontext scaffold Name=ConnectionStrings.HarshaDbConnection  Microsoft.EntityFrameworkCore.SqlServer -o Models --force`
 
- ConfigureServices method -> `services.AddDbContext<harshaDBContext>(opt => opt.UseSqlServer      (Configuration.GetConnectionString("HarshaDbConnection")));`
+ startup class ConfigureServices method -> `services.AddDbContext<harshaDBContext>(opt => opt.UseSqlServer      (Configuration.GetConnectionString("HarshaDbConnection")));`
 
 **Creating Dto's and map Dto to model**
 
 `dotnet add package AutoMapper.Extensions.Microsoft.DependencyInjection`
+
+ startup class ConfigureServices method -> `services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());`
 
 
