@@ -50,4 +50,5 @@ Add configuration in appsettings.json
 
 `dotnet ef dbcontext scaffold Name=ConnectionStrings.HarshaDbConnection  Microsoft.EntityFrameworkCore.SqlServer -o Models --force`
 
+ ConfigureServices method -> `services.AddDbContext<harshaDBContext>(opt => opt.UseSqlServer      (Configuration.GetConnectionString("HarshaDbConnection")));`
 
