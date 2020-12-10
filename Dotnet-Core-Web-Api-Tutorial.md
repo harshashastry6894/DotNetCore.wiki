@@ -58,4 +58,6 @@ To store connection string
 
  startup class ConfigureServices method -> `services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());`
 
+Create a profile and mapper -> Profiles/CommandsProfile
+
 
