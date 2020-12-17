@@ -10,11 +10,11 @@
 
 `{`
 
-`show()`
+ `show()`
 
-`show(int i)`
+ `show(int i)`
 
-`public virtual void Test()`  // Overridable 
+ `public virtual void Test()`  // Overridable 
 
 `}`
 
@@ -22,24 +22,25 @@
 
 `{`
 
-`show(string i)`
+ `show(string i)`
 
-`public override void Test()`  // Overriding
+ `public override void Test()`  // Overriding
 
-`static void Main()`
+ `static void Main()`
 
 `{`
 
-`Class2 c= new Class2();`
+ `Class2 c= new Class2();`
 
-`c.show();`
+ `c.show();`
 
-`c.show(10)`
+ `c.show(10)`
 
-`c.show("hai");`
+ `c.show("hai");`
 
-`c.Test();`  // Calling child test method since it is Overriding by child class else it will call parent's Test method
+ `c.Test();`  // Calling child test method since it is Overriding by child class else it will call parent's Test method
 
+`}`
 
 `}`
 
@@ -50,7 +51,6 @@ Overloading:
 3. Overloading is all about defining multiple behaviors to a method. 
 
 Overriding:
-
 1. In this case we define multiple methods with the same name and same parameters.
 2. This can be performed only between parent and child classes but never be performed with the same class.
 3. While overriding a parents method under the child class, child class requires permission from it's parent class.
