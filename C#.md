@@ -1,8 +1,6 @@
-# C sharp tutorials
+### Polymorphism
 
-**Polymorphism**
-
-1. Method Overriding: 
+**1. Method Overriding:** 
    It's an approach of re implementing the a parent class method under the child class with the same signature.
 
 Overloading:
@@ -59,7 +57,7 @@ Note:
 
 `}`
 
-2. Method Hiding/Shadowing: is also an approach of re implementing a parent classes method under the child class exactly with the same name and signature.
+**2. Method Hiding/Shadowing**: is also an approach of re implementing a parent classes method under the child class exactly with the same name and signature.
 *  In method overriding child class re implements it's parent class method which are declared as virtual, where as in the method hiding child class can re implement any parent's method even if the method is not declared as virtual.
 * We can re implement a parent class method in child class with 2 approaches 
 
@@ -91,4 +89,8 @@ Note:
 `}`
 
 `}`
-   
+
+Note: If we don't specifies the new keyword the program will executes but compiler will show warning that it is already declared in parent class.
+
+Difference between overriding and hiding:
+A parent class reference even if we created using child class instance can't access any members that are purely defined under the child class but can call overridden members of child class, because overridden members are not considered as pure child class members, but members which are re implemented by using the approach of hiding are considered as pure child class members and not accessible to parent's reference.   
