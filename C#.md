@@ -2,9 +2,24 @@
 
 **Polymorphism**
 
-1. Method Overriding:
-
+1. Method Overriding: 
    It's an approach of re implementing the a parent class method under the child class with the same signature.
+
+Overloading:
+1. In this case we define multiple methods with the same name by changing their parameters.
+2. This can be performed either within a class as well as between parent and child classes also.
+3. While overloading a parent class methods under the child class, child class doesn't require to take any permission from the parent class.
+3. Overloading is all about defining multiple behaviors to a method. 
+
+Overriding:
+1. In this case we define multiple methods with the same name and same parameters.
+2. This can be performed only between parent and child classes but never be performed with the same class.
+3. While overriding a parents method under the child class, child class requires permission from it's parent class.
+4. Overriding is all about changing the behavior of parent class method under child class.
+
+Note:
+1. If we want to override a parents method under child class first that method should be declared by using virtual modifier in parent class.
+2. Any virtual method of the parent class can be overridden by the child if required by using override modifier.
 
 `class 1`
 
@@ -44,18 +59,36 @@
 
 `}`
 
-Overloading:
-1. In this case we define multiple methods with the same name by changing their parameters.
-2. This can be performed either within a class as well as between parent and child classes also.
-3. While overloading a parent class methods under the child class, child class doesn't require to take any permission from the parent class.
-3. Overloading is all about defining multiple behaviors to a method. 
+2. Method Hiding/Shadowing: is also an approach of re implementing a parent classes method under the child class exactly with the same name and signature.
+*  In method overriding child class re implements it's parent class method which are declared as virtual, where as in the method hiding child class can re implement any parent's method even if the method is not declared as virtual.
+* We can re implement a parent class method in child class with 2 approaches 
 
-Overriding:
-1. In this case we define multiple methods with the same name and same parameters.
-2. This can be performed only between parent and child classes but never be performed with the same class.
-3. While overriding a parents method under the child class, child class requires permission from it's parent class.
-4. Overriding is all about changing the behavior of parent class method under child class.
+`class 1`
 
-Note:
-1. If we want to override a parents method under child class first that method should be declared by using virtual modifier in parent class.
-2. Any virtual method of the parent class can be overridden by the child if required by using override modifier.
+`{`
+
+ `public virtual void Test1() {Cw("parent test1")}`  // Overridable 
+
+ `public virtual void Test2() {Cw("parent test2")}`
+
+`}`
+
+`Class 2: class 1`
+
+`{`
+
+ `public override void Test1() {Cw("child test1")}`  // Overriding
+
+ `public new void Test2() {Cw("child test2")}` // method hiding
+
+`{`
+
+ `Class2 c= new Class2();`
+
+ `c.Test1();` -> child test1 // Calling child test method since it is Overriding by child class else it will call parent's Test method
+
+ `c.Test2();` -> child test2
+`}`
+
+`}`
+   
