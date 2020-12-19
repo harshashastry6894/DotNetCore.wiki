@@ -93,4 +93,19 @@ Note:
 Note: If we don't specifies the new keyword the program will executes but compiler will show warning that it is already declared in parent class.
 
 Difference between overriding and hiding:
-A parent class reference even if we created using child class instance can't access any members that are purely defined under the child class but can call overridden members of child class, because overridden members are not considered as pure child class members, but members which are re implemented by using the approach of hiding are considered as pure child class members and not accessible to parent's reference.   
+A parent class reference even if we created using child class instance can't access any members that are purely defined under the child class but can call overridden members of child class, because overridden members are not considered as pure child class members, but members which are re implemented by using the approach of hiding are considered as pure child class members and not accessible to parent's reference. 
+
+**3. Operator overloading:** 
+* Method overloading is an approach of defining multiple behavior's to a method and those behavior's will vary based on the parameters of that method. 
+Ex: str = "Hello How are you";
+    str.Substring(14);   you
+    str.Substring(10);   are you
+    str.Substring(10,3); are
+
+* Operator overloading is an approach of defining multiple behavior's to an operator and those behavior will vary based on the operand types between which the operator is used.  
+Ex: + can be used as addition operator between integers and concatenation operator between strings.
+   [<modifier>] static <return type> operator <opt>(<operand types>)
+   {
+     Logic
+   }
+For detailed ex: https://www.youtube.com/watch?v=eBGO0YG9jKs&list=PLVlQHNRLflP-jc5Fbhfdhzv52AWYq836j&index=16
