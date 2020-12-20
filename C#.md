@@ -109,3 +109,29 @@ Ex: + can be used as addition operator between integers and concatenation operat
      Logic
    }
 For detailed ex: https://www.youtube.com/watch?v=eBGO0YG9jKs&list=PLVlQHNRLflP-jc5Fbhfdhzv52AWYq836j&index=16
+
+### Abstract classes and methods:
+
+**Abstract method:** A method without any method body is known as abstract method, what the method contains is only declaration of the method. 
+**Abstract Class:** A class which contains abstract method is called as abstract class. A class must be abstract if it contains abstract method.
+
+`abstract class Math 
+
+{
+
+public abstract void Add(int x, int y);
+
+}`
+
+* If a method is declared as abstract under any class then the child class of that class is responsible for implementing the method without fail.
+* Concept of abstract methods will be nearly similar to the concept of overriding(re implement in child class using override keyword). But abstract method is mandatory to reimplement in child class where as virtual method is optional to re implement in child class.
+
+Abstract class:
+* Abstract methods
+* Non Abstract methods
+
+Child class of abstract methods:
+* Implement each and every abstract method of parent class
+* Now only we can consume non abstract methods of parent class
+
+Note: We cannot able to create an instance of abstract class.
