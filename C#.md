@@ -134,6 +134,7 @@ Child class of abstract methods:
 * Implement each and every abstract method of parent class
 * Now only we can consume non abstract methods of parent class
 * Abstract method (class) is used when you want to make sure that all the child class should implement that method and name and signature of the method should be same in child class.
+
 Ex: GetArea is a common method in rectangle, circle, traingle. It should be declared as abstract in parent class.
 
 Note: We cannot able to create an instance of abstract class.
