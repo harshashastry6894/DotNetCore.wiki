@@ -138,3 +138,13 @@ Child class of abstract methods:
 Ex: GetArea is a common method in rectangle, circle, traingle. It should be declared as abstract in parent class.
 
 Note: We cannot able to create an instance of abstract class.
+
+**Interface:**
+Class : it contains only method with method body (non abstract methods)
+
+Abstract class: it can contains both abstract and non abstract methods.
+
+Interface: it contains only abstract methods.
+
+* Every method of interface should be implement by the inherited class.
+* Every method of interface is by default abstract so it is not needed to specify abstract keyword explicitly and inherited class is also not required to use override keyword while implementing.
