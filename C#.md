@@ -140,6 +140,7 @@ Ex: GetArea is a common method in rectangle, circle, traingle. It should be decl
 Note: We cannot able to create an instance of abstract class.
 
 **Interface:**
+
 Class : it contains only method with method body (non abstract methods)
 
 Abstract class: it can contains both abstract and non abstract methods.
