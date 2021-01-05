@@ -139,7 +139,7 @@ Ex: GetArea is a common method in rectangle, circle, traingle. It should be decl
 
 Note: We cannot able to create an instance of abstract class.
 
-**Interface:**
+### Interface:
 
 Class : it contains only method with method body (non abstract methods)
 
@@ -150,3 +150,5 @@ Interface: it contains only abstract methods.
 * Every method of interface should be implement by the inherited class.
 * Every method of interface is by default abstract so it is not needed to specify abstract keyword explicitly and inherited class is also not required to use override keyword while implementing.
 * Multiple inheritance is not supported for class in c# because of ambiguity problem, so in c# we can achieve multiple inheritance through interface. (See part 2 video of interface to get more information)
+
+### Structures:
