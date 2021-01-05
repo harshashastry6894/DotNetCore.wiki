@@ -152,3 +152,38 @@ Interface: it contains only abstract methods.
 * Multiple inheritance is not supported for class in c# because of ambiguity problem, so in c# we can achieve multiple inheritance through interface. (See part 2 video of interface to get more information)
 
 ### Structures:
+
+* Class is a user defined data type.
+* Structure is also user defined data type.
+
+* Structures in c language contains only field, but in c# most of the members what class can contain like fields, methods, constructors, properties, operators and methods etc.
+
+syntax: `[access specifier] struct <Name> 
+{
+body
+}`
+
+**Differences:**
+* Class is a reference type where structure is value type.
+* Memory allocation for class instance is performed on managed heap where as for structure it is performed on stack memory.
+* Class is used to represent large volume of data where as structure is used for smaller value of data.
+
+  Eg:  Predefined data type such as object and string are classes where as int, float, double, bool are structures.
+
+* In case of class `new` keyword is mandatory to create an instance where as in structure it is optional.
+* Fields of class can be initialized at the time of declaration where as in structure is not possible, either we have initialize in constructor or after instance is created
+ 
+`Test obj;`
+
+` obj.i = 10`.
+
+`struct Test`
+
+`{`
+
+ `int i = 10 // error`
+
+`}`
+
+* In a class we can define any constructor by explicitly and by default implicitly it has parameter less constructor where as in structure we cannot define parameter less constructor explicitly but we can define parameterized constructor explicitly since program will implicitly define parameter less contructor.
+* Class supports inheritance where as structure does not support inheritance.
