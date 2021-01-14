@@ -190,3 +190,5 @@ body
 
 ### Properties:
 * Property is a member of class using which we can expose values associated with a class to the outside environment.
+* Property is used to provide get or set or both access to the fields. 
+* Property is used over public when the field is restricted either for get or set or set based on some conditions.
