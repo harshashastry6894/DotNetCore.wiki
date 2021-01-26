@@ -188,6 +188,8 @@ body
 * In a class we can define any constructor by explicitly and by default implicitly it has parameter less constructor where as in structure we cannot define parameter less constructor explicitly but we can define parameterized constructor explicitly since program will implicitly define parameter less contructor.
 * Class supports inheritance where as structure does not support inheritance.
 
+### Enum: Enum is a list of named constant values
+
 ### Properties:
 * Property is a member of class using which we can expose values associated with a class to the outside environment.
 * Property is used to provide get or set or both access to the fields. 
