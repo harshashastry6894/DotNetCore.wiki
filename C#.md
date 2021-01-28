@@ -194,3 +194,11 @@ body
 * Property is a member of class using which we can expose values associated with a class to the outside environment.
 * Property is used to provide get or set or both access to the fields. 
 * Property is used over public when the field is restricted either for get or set or set based on some conditions.
+
+### Delegates:
+* It is a type safe function pointer
+* A delegate holds the reference of a method and then calls the method of the execution
+* To call a method using delegate we have 3 steps:
+  1. Define a delegate
+     [<modifiers>] delegate void|type <Name>(<parameter list>)
+     public delegate void AddDelegate(int a, int b);
