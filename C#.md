@@ -207,4 +207,4 @@ body
      AddDelegate ad = new AddDelegate(p.AddNums);
   3. Call the delegate by passing required parameter values, so that internally the method which is bound with the delegate gets executed.
 
-     ad(100,50);
+     ad(100,50); or ad.Invoke(100,50);
