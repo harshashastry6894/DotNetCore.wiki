@@ -201,6 +201,7 @@ body
 * To call a method using delegate we have 3 steps:
   1. Define a delegate
      [<modifiers>] delegate void|type <Name>(<parameter list>)
+
      public delegate void AddDelegate(int a, int b);
   2. Instantiating the delegate
      AddDelegate ad = new AddDelegate(p.AddNums);
