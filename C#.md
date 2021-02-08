@@ -232,7 +232,7 @@ Ex: `namespace example`
     
     `public delegate string GreetingsDelegate(string name);`
 
-     `class AnonymousEx
+     `class AnonymousEx`
 
      `{`
 
