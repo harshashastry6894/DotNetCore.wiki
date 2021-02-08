@@ -236,20 +236,20 @@ Ex: `namespace example`
 
      `{`
 
-      `static void Main()`
+      static void Main()
 
-      `{`
+      {
 
-         `GreetingsDelegate obj = new delegate (string name)`
+         GreetingsDelegate obj = new delegate (string name);
 
-         `{`
+         {
 
-           `return "Hello" + name + " a very good morning!";
+           return "Hello" + name + " a very good morning!";
 
-         `}`
+         }
  
-          `string str = obj.Invoke("Scott");`
+          string str = obj.Invoke("Scott");
 
-    `}`
+    }
 
 
