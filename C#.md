@@ -215,10 +215,10 @@ body
 * Real world example: A Rectangle class is having GetArea and GetPremeiter method with width and height as a parameter. I want to invoke both the methods and get results by passing width and height.
 Ex: `public delegate void RectangleDelegate(double width, double height);`
 
-`RectangleDelegate rd = new RectangleDelegate(p.GetArea);`
+    `RectangleDelegate rd = new RectangleDelegate(p.GetArea);`
 
-`rd += p.GetPremetier`;
+    `rd += p.GetPremetier`;
 
-`rd.Invoke(12.4,24.4);`
+    `rd.Invoke(12.4,24.4);`
 
 Note: when you want to create a multicast delegate make sure that both methods should not return a value (void type), if it is returning a value then last instantiated method result will be overritten.
