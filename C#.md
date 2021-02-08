@@ -221,4 +221,35 @@ Ex: `public delegate void RectangleDelegate(double width, double height);`
 
     `rd.Invoke(12.4,24.4);`
 
-Note: when you want to create a multicast delegate make sure that both methods should not return a value (void type), if it is returning a value then last instantiated method result will be overritten.
+Note: when you want to create a multicast delegate make sure that both methods should not return a value (void type), if it is returning a value then last instantiated method result will be overwritten.
+
+### Anonymous methods:
+* A method without any name and contains only body and method is defined by the delegate keyword.
+* Anonymous method used when method contains small volume or lesser number of lines code so that no need to specify method and return type etc.
+Ex: `namespace example`
+
+    `{`
+    
+    `public delegate string GreetingsDelegate(string name);`
+
+     `class AnonymousEx
+
+     `{`
+
+      `static void Main()`
+
+      `{`
+
+         `GreetingsDelegate obj = new delegate (string name)`
+
+         `{`
+
+           `return "Hello" + name + " a very good morning!";
+
+         `}`
+ 
+          `string str = obj.Invoke("Scott");`
+
+    `}`
+
+
