@@ -252,4 +252,8 @@ Ex: `namespace example`
 
     }
 
-
+### Generic delegates:
+* Pre defined delegates: Func, action, Predicate
+* Func: This delegate is used when a method is having return type and it takes up to 16 inputs and 1 output.
+* Action: This delegate is used when method return void and it takes up to 16 inputs.
+* Predicate: This delegate is used when method return type is Boolean and it takes up to 16 inputs.
