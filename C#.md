@@ -257,3 +257,20 @@ Ex: `namespace example`
 * Func: This delegate is used when a method is having return type and it takes up to 16 inputs and 1 output.
 * Action: This delegate is used when method return void and it takes up to 16 inputs.
 * Predicate: This delegate is used when method return type is Boolean and it takes up to 16 inputs.
+
+### Extension methods:
+* extension methods is a mechanism of adding a methods to the existing class or structure (A source code might not be known) without modifying the class.
+* inheritance is a mechanism using which we can extend the functionalities of a class, But we cannot inherit the sealed class and also inheritance is not possible for struct.
+* If we use inheritance we need to create a instance of child class to call both parent and child class methods.
+* Extension methods should be static and class that extends the existing class should be static.
+* Extensions methods are defined as static but once they are bound with any class or structure they turn to non static
+* If an extension method is defined with same name and signature of existing method of the class and then extension method will not be called since the preference is always goes to original class method.
+* First parameter should always type of class which is extending and preceding with this keyword.
+
+Ex: `public static class extension {`
+
+     `public static void test(this Program p) {`
+      // code
+      `}}`
+
+Example: If we want to add factorial extension method to int or want to add Anagram(palindrome) method to string.
