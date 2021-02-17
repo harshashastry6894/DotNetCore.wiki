@@ -274,3 +274,9 @@ Ex: `public static class extension {`
       `}}`
 
 Example: If we want to add factorial extension method to int or want to add Anagram(palindrome) method to string.
+
+### String vs StringBuilder:
+* strings are immutable, you can perform concatenation operation but it will create a new copy.
+* StringBuilder is mutable
+Ex: StringBuilder sb = new StringBuilder("Hello");
+sb.Append("Harsha")
