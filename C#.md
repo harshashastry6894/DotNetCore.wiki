@@ -280,3 +280,9 @@ Example: If we want to add factorial extension method to int or want to add Anag
 * StringBuilder is mutable
 Ex: StringBuilder sb = new StringBuilder("Hello");
 sb.Append("Harsha")
+
+### Exception Handling:
+* Exception handling used for runtime errors.
+* IndexOutOfBoundsException -> trying to access array elements not in the array range.
+* DivideByZeroException
+* OverFlowException -> when trying to access more memory than allocated (assigning integer value greater than 64 bit)
