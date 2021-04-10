@@ -41,6 +41,10 @@ ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 * **Reference of a class:** a copy of class that is initialized by using existing instance and will share the same memory of existing instance
 
              ex: Student s = new Student(); Student s1 = s;
+
+### Different kind of variables
+https://www.geeksforgeeks.org/c-sharp-types-of-variables/
+
 ### Encapsulation
 Encapsulation, in object oriented programming methodology, prevents access to implementation details.
 
