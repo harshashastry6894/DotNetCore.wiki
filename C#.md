@@ -1,3 +1,11 @@
+### Fundamentals
+* C# is an object oriented programming language developed by Microsoft and it is widely used for developing desktop applications, web applications and web services.
+* .NET is a software framework which is designed and developed by Microsoft. The first version of the .Net framework was 1.0 which came in the year 2002.There is a variety of programming languages available on the .Net platform, VB.Net and C# being the most common ones. It is used to build applications for Windows, mobile, web
+* **The Common Language Runtime** run-time environment in the .NET Framework that runs the codes and helps in making the development process easier by providing the various services such as memory management, security handling, exception handling, garbage collection, thread management,
+* **Garbage Collector** is used to provide the Automatic Memory Management feature. If there was no garbage collector, programmers would have to write the memory management codes which will be a kind of overhead on programmers
+* Language specific compiler compiles the source code into the **MSIL(Microsoft Intermediate Language)** which is also know as the **CIL(Common Intermediate Language) or IL(Intermediate Language)**
+* **JIT(Just In Time Compiler)** is responsible for converting the CIL(Common Intermediate Language) into machine code or native code using the CLR.
+
 ### Polymorphism
 
 **1. Method Overriding:** 
