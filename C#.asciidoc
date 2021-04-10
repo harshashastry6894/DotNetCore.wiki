@@ -25,7 +25,7 @@ ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 4. **Static constructor**: 
 * static constructor is used to initialize the static members 
 * static constructor will not contain any parameters.
-* static constructor will be execute by the compiler and cannot be called explicitly.
+* static constructor will be executed by the compiler and cannot be called by creating instance or explicitly.
 * static constructor can be defined explicitly or compiler will define implicit static constructor by default if there is any static members.
 * static constructor is the first constructor to be called by the program. 
 * static constructor will be called whenever program starts it's execution whereas non static constructor will be called after creating an instance.
