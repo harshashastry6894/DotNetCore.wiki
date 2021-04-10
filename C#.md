@@ -19,7 +19,42 @@
 
 ### Types of constructor
 1. **default or parameter less constructor** : it will not take any parameters and it can be defined explicitly or it will be defined by implicitly by the compiler.
-2. **Parameterized constructors**: It will take parameters and can only defined explicitly by the programmer
+2. **Parameterized constructors**: It will take parameters and can only defined explicitly by the programmer.
+3. **Copy constructor**: used to create a multiple instance for same value. If we have a scenario to create instance for same set of values we can use copy constructor.
+ex: 
+`class Student {`
+      `private string name;`
+      `private int rank;`
+
+      `public Student(Student s) {`
+         `name = s.name;`
+         `rank = s.rank;`
+      `}`
+
+      `public Student(string name, int rank) {`
+         `this.name = name;`
+         `this.rank = rank;`
+      `}`
+
+      `public string Display {`
+         `get {`
+            `return " Student " + name +" got Rank "+ rank.ToString();`
+         `}`
+      `}`
+   `}`
+
+   `class StudentInfo {`
+      `static void Main() {`
+         `Student s1 = new Student("Jack", 2);`
+
+         `// copy constructor`
+         `Student s2 = new Student(s1);`
+
+         `// display`
+         `Console.WriteLine(s2.Display);`
+         `Console.ReadLine();`
+      `}`
+   `}`
 
 ### Polymorphism
 
