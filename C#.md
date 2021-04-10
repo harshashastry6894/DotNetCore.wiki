@@ -9,6 +9,15 @@
 * Type safety is provided by the type checker by using the **Common Type System (CTS)** ( value type - int, float, boolean and reference types - objects, strings)
 * **namespace** is a collection on classes which is used to group a similar classes together. **assembly** is a collection of namespaces which are compiles to executables or dll's.
 
+### Constructors
+* A class is collection of members, methods, constructors.
+* constructors are responsible for initializing of a members of class.
+* name of constructor should be the name of class and more over it is a non value returning method.
+* every class should have a constructor to create a instance.
+* if any constructor is not defined in the class then the compiler will define implicit default constructor (parameter less).
+* by default access specifier for constructor is public. 
+* we can define explict default or parameterized constructor
+
 ### Polymorphism
 
 **1. Method Overriding:** 
