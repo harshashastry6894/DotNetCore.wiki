@@ -22,39 +22,39 @@
 2. **Parameterized constructors**: It will take parameters and can only defined explicitly by the programmer.
 3. **Copy constructor**: used to create a multiple instance for same value. If we have a scenario to create instance for same set of values we can use copy constructor.
 ex: 
-`class Student {`
-      `private string name;`
-      `private int rank;`
+_class Student {_
+      _private string name;_
+      _private int rank;_
 
-      `public Student(Student s) {`
-         `name = s.name;`
-         `rank = s.rank;`
-      `}`
+      _public Student(Student s) {_
+         _name = s.name;_
+         _rank = s.rank;_
+      _}_
 
-      `public Student(string name, int rank) {`
-         `this.name = name;`
-         `this.rank = rank;`
-      `}`
+      _public Student(string name, int rank) {_
+         _this.name = name;_
+         _this.rank = rank;_
+      _}_
 
-      `public string Display {`
-         `get {`
-            `return " Student " + name +" got Rank "+ rank.ToString();`
-         `}`
-      `}`
-   `}`
+      _public string Display {_
+         _get {_
+            _return " Student " + name +" got Rank "+ rank.ToString();_
+         _}_
+      _}_
+   _}_
 
-   `class StudentInfo {`
-      `static void Main() {`
-         `Student s1 = new Student("Jack", 2);`
+   _class StudentInfo {_
+      _static void Main() {_
+         _Student s1 = new Student("Jack", 2);_
 
-         `// copy constructor`
-         `Student s2 = new Student(s1);`
+         _// copy constructor_
+         _Student s2 = new Student(s1);_
 
-         `// display`
-         `Console.WriteLine(s2.Display);`
-         `Console.ReadLine();`
-      `}`
-   `}`
+         _// display_
+         _Console.WriteLine(s2.Display);_
+         _Console.ReadLine();_
+      _}_
+   _}_
 
 ### Polymorphism
 
