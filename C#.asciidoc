@@ -29,6 +29,7 @@ ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 * static constructor can be defined explicitly or compiler will define implicit static constructor by default.
 * static constructor is the first constructor to be called by the program. 
 * static constructor will be called whenever program starts it's execution whereas non static constructor will be called after creating an instance.
+* static constructor will be called only 1 time whereas non static constructor will be call 0 to n times.
 
 ### Polymorphism
 
