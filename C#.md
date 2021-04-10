@@ -42,7 +42,9 @@ ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 
              ex: Student s = new Student(); Student s1 = s;
 ### Encapsulation
+Encapsulation, in object oriented programming methodology, prevents access to implementation details.
 
+Abstraction and encapsulation are related features in object oriented programming. Abstraction allows making relevant information visible and encapsulation enables a programmer to implement the desired level of abstraction
 **Access specifiers: ** used to define the scope of member or methods
 * private: methods or members can be accessible only within the class it is defined.
 * protected: methods or members can be accessible either within the class or by child class.
