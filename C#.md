@@ -23,16 +23,24 @@
 3. **Copy constructor**: used to create a multiple instance for same value. If we have a scenario to create instance for same set of values we can use copy constructor.
 ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 4. **Static constructor**: 
-* static constructor is used to initialize the static members 
-* static constructor will not contain any parameters.
-* static constructor will be executed by the compiler and cannot be called by creating instance or explicitly.
-* static constructor can be defined explicitly or compiler will define implicit static constructor by default if there is any static members.
-* static constructor is the first constructor to be called by the program. 
-* static constructor will be called whenever program starts it's execution whereas non static constructor will be called after creating an instance.
-* static constructor will be called only 1 time whereas non static constructor will be call 0 to n times.
+     * static constructor is used to initialize the static members 
+     * static constructor will not contain any parameters.
+     * static constructor will be executed by the compiler and cannot be called by creating instance or explicitly.
+     * static constructor can be defined explicitly or compiler will define implicit static constructor by default if there is any static members.
+     * static constructor is the first constructor to be called by the program. 
+     * static constructor will be called whenever program starts it's execution whereas non static constructor will be called after creating an instance.
+     * static constructor will be called only 1 time whereas non static constructor will be call 0 to n times.
 
 ### Difference between class variables
-* Variable of a class:
+* **Variable of a class:** a copy of class that is not initialized 
+               
+             ex: Student s; (Student type used as a parameter or return type)
+* **Instance of a class:** a copy of class that is initialized by using new keyword which has it's own memory and never shared with other instance.
+               
+             ex: Student s = new Student();
+* **Reference of a class:** a copy of class that is initialized by using existing instance and will share the same memory of existing instance
+
+             ex: Student s = new Student(); Student s1 = s;
 
 ### Polymorphism
 
