@@ -46,7 +46,7 @@ Encapsulation, in object oriented programming methodology, prevents access to im
 
 Abstraction and encapsulation are related features in object oriented programming. Abstraction allows making relevant information visible and encapsulation enables a programmer to implement the desired level of abstraction
 
-**Access specifiers: ** used to define the scope of member or methods
+**Access specifiers:** used to define the scope of member or methods
 * private: methods or members can be accessible only within the class it is defined.
 * protected: methods or members can be accessible either within the class or by child class.
 * internal: methods or members can be accessible within the specified namespace/project.
