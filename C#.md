@@ -41,6 +41,14 @@ ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 * **Reference of a class:** a copy of class that is initialized by using existing instance and will share the same memory of existing instance
 
              ex: Student s = new Student(); Student s1 = s;
+### Encapsulation
+
+**Access specifiers: ** used to define the scope of member or methods
+* private: methods or members can be accessible only within the class it is defined.
+* protected: methods or members can be accessible either within the class or by child class.
+* internal: methods or members can be accessible within the specified namespace/project.
+* protected internal: methods or members can be accessible within the specified namespace/project or child class of different namespace/project.
+* public: methods or members can be accessible by any class in the solution project.
 
 ### Polymorphism
 
