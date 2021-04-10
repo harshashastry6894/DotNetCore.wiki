@@ -7,7 +7,7 @@
 * **JIT(Just In Time Compiler)** is responsible for converting the CIL(Common Intermediate Language) into machine code or native code using the CLR.
 * **FCL(Framework Class Library)** is the collection of reusable, object-oriented class libraries and methods.
 * Type safety is provided by the type checker by using the **Common Type System (CTS)** ( value type - int, float, boolean and reference types - objects, strings)
-* **namespace **is a collection on classes which is used to group a similar classes together. **assemblies **is a collection of namespaces which are compiles to executables or dll's.
+* **namespace** is a collection on classes which is used to group a similar classes together. **assembly** is a collection of namespaces which are compiles to executables or dll's.
 
 ### Polymorphism
 
