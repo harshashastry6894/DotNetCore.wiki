@@ -15,8 +15,11 @@
 * name of constructor should be the name of class and more over it is a non value returning method.
 * every class should have a constructor to create a instance.
 * if any constructor is not defined in the class then the compiler will define implicit default constructor (parameter less).
-* by default access specifier for constructor is public. 
-* we can define explict default or parameterized constructor
+* by default access specifier for constructor is public.
+
+### Types of constructor
+1. **default or parameter less constructor** : it will not take any parameters and it can be defined explicitly or it will be defined by implicitly by the compiler.
+2. **Parameterized constructors**: It will take parameters and can only defined explicitly by the programmer
 
 ### Polymorphism
 
