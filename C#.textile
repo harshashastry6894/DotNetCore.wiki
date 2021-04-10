@@ -10,7 +10,7 @@
 * **namespace** is a collection of classes which is used to group a similar classes together. **assembly** is a collection of namespaces which are compiles to executables or dll's.
 
 ### Constructors
-* A class is collection of members, methods, constructors.
+* A class is a user defined data type which contains a collection of members, methods, constructors.
 * constructors are responsible for initializing of a members of class.
 * name of constructor should be the name of class and more over it is a non value returning method.
 * every class should have a constructor to create a instance.
@@ -30,6 +30,9 @@ ex: https://www.tutorialspoint.com/What-is-a-copy-constructor-in-Chash
 * static constructor is the first constructor to be called by the program. 
 * static constructor will be called whenever program starts it's execution whereas non static constructor will be called after creating an instance.
 * static constructor will be called only 1 time whereas non static constructor will be call 0 to n times.
+
+### Difference between class variables
+* Variable of a class:
 
 ### Polymorphism
 
