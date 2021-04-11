@@ -357,3 +357,5 @@ syntax: from alias in collection [clauses] select alias | new { columns}
 clauses:
 where,
 group by, order by
+
+In linq we don't have having clause so if we write where after group by then it will act a having clause
