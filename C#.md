@@ -345,3 +345,6 @@ sb.Append("Harsha")
 * IndexOutOfBoundsException -> trying to access array elements not in the array range.
 * DivideByZeroException
 * OverFlowException -> when trying to access more memory than allocated (assigning integer value greater than 64 bit)
+
+### Linq (Language integrated query)
+* a query language using which we can write queries on wide variety of data source ( collections, arrays, json, xml, databases)
