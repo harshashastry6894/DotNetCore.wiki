@@ -359,3 +359,17 @@ where,
 group by, order by
 
 In linq we don't have having clause so if we write where after group by then it will act a having clause
+
+**order by :**
+* from e in emps orderby e.sal select e
+* sal.OrderBy(e => e.sal)
+* from e in emps orderby e.sal descending select e
+* sal.OrderByDescending(e => e.sal)
+
+**group by :** 
+* get number of employees in each department - from e in emps group e by e.dept into G select new { dept = G.key, G.count()}
+* sal.GroupBy(e => e.sal)
+* get number of employees in each job- from e in emps group e by e.job into G select new { dept = G.key, G.count()}
+* sal.GroupBy(e => e.dept)
+
+linq -> https://linqsamples.com/linq-to-objects/aggregation/Min
