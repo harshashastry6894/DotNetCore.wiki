@@ -352,3 +352,8 @@ sb.Append("Harsha")
 * using c# it is difficult to write complex queries(CRUD) with the introduction of linq we can perform CRUD operation easily as in SQL.
 * compile type check and type safe compared to sql
 * debugging is possible in linq
+
+syntax: from alias in collection [clauses] select alias | new { columns}
+clauses:
+where,
+group by, order by
