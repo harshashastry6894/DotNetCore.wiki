@@ -348,3 +348,7 @@ sb.Append("Harsha")
 
 ### Linq (Language integrated query)
 * a query language using which we can write queries on wide variety of data source ( collections, arrays, json, xml, databases)
+* introduced in .net framework 3.5
+* using c# it is difficult to write complex queries(CRUD) with the introduction of linq we can perform CRUD operation easily as in SQL.
+* compile type check and type safe compared to sql
+* debugging is possible in linq
